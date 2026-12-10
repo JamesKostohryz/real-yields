@@ -1,22 +1,22 @@
 Metric,Value
-As of,2026-12-07
+As of,2026-12-08
 ,
 REAL YIELDS (%),
-5-Year Real,2.746
-10-Year Real,2.934
-30-Year Real,3.246
-5y5y Forward Real,3.123
+5-Year Real,2.736
+10-Year Real,2.924
+30-Year Real,3.232
+5y5y Forward Real,3.112
 ,
 BREAKEVEN INFLATION (%),
-5-Year Breakeven,2.031
-10-Year Breakeven,2.067
-30-Year Breakeven,2.185
-5y5y Forward Breakeven,2.102
+5-Year Breakeven,2.051
+10-Year Breakeven,2.077
+30-Year Breakeven,2.21
+5y5y Forward Breakeven,2.103
 ,
 EXPECTED INFLATION (%),
 10-Year Expected Inflation,2.666
 5y5y Forward Expected Inflation,2.614
 ,
 CURVE SLOPES (pp),
-Real 2s10s,0.281
-Nominal 2s10s,0.252
+Real 2s10s,0.278
+Nominal 2s10s,0.212
